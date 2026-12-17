@@ -32,7 +32,7 @@ async function copyText(text, button) {
   try {
     await navigator.clipboard.writeText(text)
     const label = button.textContent
-    button.textContent = "Хууллаа ✓"
+    button.textContent = "IG шинэ tab дээр нээгдлээ✓"
     button.disabled = true
     setTimeout(() => {
       button.textContent = label
