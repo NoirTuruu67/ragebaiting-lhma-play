@@ -10,44 +10,134 @@
 <meta property="og:description" content="Стерео дуутай 60 секундын трейлер үзээд Windows тоглоомоо үнэгүй татаарай.">
 <meta property="og:image" content="https://noirturuu67.github.io/ragebaiting-lhma-play/game.jpg">
 <meta property="og:url" content="https://noirturuu67.github.io/ragebaiting-lhma-play/">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="screen.css">
+  <link rel="icon" href="mark.svg">
+  <script src="vendor/tailwind.js"></script>
+  <script src="app.js" defer></script>
 </head>
-<body>
-<header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="43" height="43" alt=""> NOIR<span>67</span></a><div class="navlinks"><a href="#install">Суулгах</a><a href="#keys">Удирдлага</a></div>
-<button id="share"><svg viewBox="0 0 24 24"><path d="m9 15 6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3M10 7l3-3a5 5 0 0 1 7 7l-3 3"/></svg><span>Линк хуулах</span></button></nav></header>
-<main class="wrap">
-<div class="overline"><b></b> 07:12 AM &nbsp; / &nbsp; МОНГОЛ УЛС</div>
-<h1>RAGEBAITING <em>LHMA</em></h1>
-<div class="layout">
-<section class="media" aria-label="Трейлер болон зургууд">
-<div class="stage">
-<video playsinline preload="metadata" poster="game.jpg" aria-label="RAGEBAITING LHMA стерео дуутай трейлер" src="trailer.mp4?v=stereo1"></video>
-<img id="still" hidden alt="">
-<button class="play" aria-label="Трейлер үзэх"><svg viewBox="0 0 32 32"><path d="M10 5L27 16L10 27Z"/></svg></button>
-<span class="ribbon">ТРЕЙЛЕР &nbsp; / &nbsp; 01:00 &nbsp; · &nbsp; СТЕРЕО</span>
-<button id="expand" hidden aria-label="Дэлгэц дүүргэх"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
-</div>
-<div id="strip" aria-label="Дүрс сонгох"></div>
-</section>
-<aside>
-<div class="capsule"><img src="cover.jpg" alt="LHMA болон шумуул"><div>RAGEBAITING <em>LHMA</em></div></div>
-<p>Чи бол хэдхэн миллиметр урт шумуул. LHMA-г унтаж байхад ойртож, цусаар хооллоод, алгадалтаас нь бултан цонхоор зугт. Цадах тусам нисэхэд улам хүнд болно.</p>
-<div class="tags"><span>Аймшиг</span><span>Нислэг</span><span>Нэг тоглогч</span></div>
-<div class="meta"><span>Хөгжүүлэгч</span> NoirTuruu67<span>Тоглоомын хэл</span> Англи</div>
-<div class="cta"><a href="https://github.com/NoirTuruu67/ragebaiting-lhma-play/releases/download/v0.1.0/RAGEBAITING-LHMA-Windows.zip" id="get"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Үнэгүй татах</a>
-<div class="spec"><svg viewBox="0 0 19 19"><path d="M1 3l7-1v7H1zm8-1 9-1v8H9zM1 10h7v7l-7-1zm8 0h9v8l-9-1z"/></svg>Windows 64-bit <i></i> ZIP · 252.3 MiB</div></div>
-</aside></div>
-<section class="how" id="install">
-<div class="sectionhead"><h2>Хэрхэн тоглох вэ?</h2><small>WINDOWS &nbsp;/&nbsp; V0.1.0</small></div>
-<div class="steps">
-<article><b>01</b><div><strong>Татах</strong><p>Дээрх товчоор ZIP файлыг татна. GitHub бүртгэл шаардлагагүй.</p></div></article>
-<article><b>02</b><div><strong>Бүрэн задлах</strong><p>ZIP дээр баруун товчоо дарж <span>Extract All…</span> сонгоно. Файлуудыг нэг хавтсанд нь байлгаарай.</p></div></article>
-<article><b>03</b><div><strong>Нислэгээ эхлүүлэх</strong><p><span>Windows</span> хавтаснаас <span>RAGEBAITING LHMA.exe</span> нээгээд <kbd>Enter</kbd> дарна.</p></div></article>
-</div></section>
-<details id="keys"><summary>Удирдлага</summary>
-<div id="controls"></div></details>
-<footer><span>NOIR67 &nbsp; / &nbsp; RAGEBAITING LHMA</span><a href="CREDITS.md">Бүтээлд оролцогчид</a><a href="trailer.mp4?v=stereo1" download>Трейлер татах ↓</a></footer>
-</main>
-<dialog><form method="dialog"><button aria-label="Хаах">×</button></form><img alt="Тоглоомын зураг"></dialog>
-<div role="status" id="notice"></div>
-<script src="app.js"></script></body></html>
+<body class="bg-gray-950 text-gray-100">
+  <!-- 1. Цэс -->
+  <header class="border-b border-gray-800 bg-black/50">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center gap-5 px-5 py-4 text-sm">
+      <a href="./" class="mr-auto flex items-center text-xl font-black">
+        <img src="mark.svg" width="42" alt="" class="mr-2">NOIR<span class="text-orange-500">67</span>
+      </a>
+      <a href="#install" class="hover:text-orange-400">Суулгах</a>
+      <a href="#keys" class="hover:text-orange-400">Удирдлага</a>
+      <a href="#feedback" class="text-orange-400">Санал өгөх</a>
+      <button id="share" class="cursor-pointer rounded-lg border border-gray-700 px-4 py-2">Линк хуулах</button>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5">
+    <p class="mt-10 font-mono text-xs tracking-widest text-gray-400">07:12 AM　 /　 МОНГОЛ УЛС</p>
+    <h1 class="my-6 text-3xl font-black tracking-tight sm:text-6xl lg:text-7xl">RAGEBAITING <span class="text-orange-500">LHMA</span></h1>
+
+    <!-- 2. Том дэлгэц дээр трейлер хоёр багана, танилцуулга нэг багана эзэлнэ -->
+    <div class="grid gap-6 lg:grid-cols-3">
+      <section class="min-w-0 lg:col-span-2" aria-label="Трейлер болон зургууд">
+        <video class="aspect-video w-full rounded-xl bg-black" controls playsinline preload="metadata"
+               poster="game.jpg" src="trailer.mp4?v=stereo1" aria-label="Стерео трейлер"></video>
+        <button id="photo" hidden class="w-full cursor-zoom-in">
+          <img id="still" alt="" class="aspect-video w-full rounded-xl object-cover">
+        </button>
+        <div id="gallery" class="mt-3 grid grid-cols-6 gap-2">
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="true">
+            <img class="aspect-video w-full object-cover" src="game.jpg" alt="▶ Трейлер">
+          </button>
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="false">
+            <img class="aspect-video w-full object-cover" src="room.jpg" alt="Унтлагын өрөө">
+          </button>
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="false">
+            <img class="aspect-video w-full object-cover" src="insect.jpg" alt="Шумуул">
+          </button>
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="false">
+            <img class="aspect-video w-full object-cover" src="flight.jpg" alt="Нислэг">
+          </button>
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="false">
+            <img class="aspect-video w-full object-cover" src="piercing.jpg" alt="LHMA">
+          </button>
+          <button type="button" class="cursor-pointer overflow-hidden rounded border-2 border-transparent aria-pressed:border-orange-500 hover:opacity-80" aria-pressed="false">
+            <img class="aspect-video w-full object-cover" src="cheek.jpg" alt="Ойроос">
+          </button>
+        </div>
+      </section>
+
+      <aside class="flex flex-col overflow-hidden rounded-xl border border-gray-700 bg-gray-900">
+        <img src="cover.jpg" alt="LHMA" class="h-44 w-full object-cover">
+        <div class="flex grow flex-col gap-4 p-5">
+          <p class="text-sm leading-6">Чи бол хэдхэн миллиметр урт шумуул. LHMA-г унтаж байхад ойртож, цусаар хооллоод, алгадалтаас нь бултан цонхоор зугт. Цадах тусам нисэхэд улам хүнд болно.</p>
+          <p class="text-sm text-orange-300">Аймшиг　/　Нислэг　/　Нэг тоглогч</p>
+          <p class="text-sm text-gray-400">NoirTuruu67　·　Тоглоомын хэл англи</p>
+          <a href="https://github.com/NoirTuruu67/ragebaiting-lhma-play/releases/download/v0.1.0/RAGEBAITING-LHMA-Windows.zip"
+             class="mt-auto rounded-lg bg-orange-500 py-3 text-center font-bold text-black hover:bg-orange-400">↓ Үнэгүй татах</a>
+          <p class="text-center text-xs text-gray-300">Windows 64-bit　·　ZIP　·　252.3 MiB</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- 3. Заавар -->
+    <section id="install" class="mt-10 border-t border-gray-800 py-8">
+      <h2 class="mb-5 text-2xl font-bold">Хэрхэн тоглох вэ?</h2>
+      <ol class="grid gap-5 md:grid-cols-3">
+        <li><b class="text-orange-400">01　Татах</b><p>Үнэгүй татах товчоор ZIP файлыг татна.</p></li>
+        <li><b class="text-orange-400">02　Бүрэн задлах</b><p>ZIP дээр баруун товчоо дарж Extract All сонгоно.</p></li>
+        <li><b class="text-orange-400">03　Нислэгээ эхлүүлэх</b><p>Windows хавтаснаас RAGEBAITING LHMA.exe нээгээд Enter дарна.</p></li>
+      </ol>
+    </section>
+    <details id="keys" class="border-y border-gray-800 py-5">
+      <summary class="cursor-pointer text-xl font-bold">Удирдлага</summary>
+      <ul class="mt-4 grid gap-3 text-gray-300 md:grid-cols-3">
+        <li>W A S D — Нисэх</li>
+        <li>Хулгана — Чиглүүлэх</li>
+        <li>Space / Ctrl — Өгсөх, доошлох</li>
+        <li>Shift / X — Хурдасгах, удаашрах</li>
+        <li>Зүүн товч — Дарж бариад хооллох</li>
+        <li>Баруун товч — Бултах</li>
+        <li>F — Бай руу харах</li>
+        <li>Esc / R — Түр зогсоох, дахин эхлэх</li>
+        <li>M / F1 — Дуу, дэлгэцийн мэдээлэл</li>
+      </ul>
+    </details>
+
+    <!-- 4. Саналын форм -->
+    <section id="feedback" class="my-10 grid gap-6 rounded-xl bg-gray-900 p-6 md:grid-cols-3">
+      <div>
+        <h2 class="mb-3 text-2xl font-bold">Дараагийн нислэг</h2>
+        <p class="text-gray-300">Тоглоомоо хамтдаа сайжруулъя. Чи дараа нь хаана нисмээр байна?</p>
+      </div>
+      <form id="survey" class="space-y-5 md:col-span-2">
+        <label class="block">Юуг сайжруулах вэ?
+          <select name="topic" class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3">
+            <option>Нислэгийн удирдлага</option>
+            <option>Дүрслэл, гэрэлтүүлэг</option>
+            <option>Дуу, хөгжим</option>
+            <option>Тоглоомын хүндрэл</option>
+            <option>Бусад</option>
+          </select>
+        </label>
+        <label class="block">Ямар шинэ түвшин нэмэх вэ?
+          <input name="level" required maxlength="80" placeholder="Жишээ нь, шөнийн гал тогоо"
+                 class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3">
+        </label>
+        <label class="block">Тоглоомыг хэрхэн сайжруулах вэ?
+          <textarea name="idea" required rows="4" maxlength="400" placeholder="Санаагаа энд бичээрэй"
+                    class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3"></textarea>
+        </label>
+        <p class="text-sm text-gray-300">GitHub-д нэвтэрч Create дарвал санал нийтэд харагдана. Хувийн мэдээлэл бүү бичээрэй. Бүртгэлгүй бол саналаа хуулж аваарай.</p>
+        <div class="flex flex-wrap gap-3">
+          <button class="cursor-pointer rounded-lg bg-orange-500 px-5 py-3 font-bold text-black hover:bg-orange-400">GitHub дээр ноорог нээх ↗</button>
+          <button type="button" id="copy" class="cursor-pointer rounded-lg border border-gray-600 px-5 py-3">Санал хуулах</button>
+        </div>
+      </form>
+    </section>
+    <footer class="flex flex-wrap justify-between gap-4 pb-8 text-sm text-gray-400">
+      <span>NOIR67　/　RAGEBAITING LHMA</span>
+      <a href="CREDITS.md">Бүтээлд оролцогчид</a>
+      <a href="trailer.mp4?v=stereo1" download>Трейлер татах ↓</a>
+    </footer>
+  </main>
+  <dialog class="m-auto max-w-11/12 bg-transparent backdrop:bg-black/90">
+    <button class="cursor-zoom-out"><img alt="Зургийг хаах" class="max-h-screen"></button>
+  </dialog>
+</body>
+</html>
