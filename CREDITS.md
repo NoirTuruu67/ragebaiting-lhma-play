@@ -19,3 +19,7 @@ The head and hands use sections of the [MakeHuman hm08 mesh](https://github.com/
 The mosquito, room shell, bedding, nightstands, desk, shelving, reading lamps, wall prints, clothing, procedural surface details, audio synthesis, shaders, simulation and controls were made for RAGEBAITING LHMA. The supplied gameplay clip was a movement and scale reference. No footage, audio or models from it are embedded.
 
 Keep this file with copies of the game and its source.
+
+## Trailer music and sound
+
+The original score for the 60-second film features orchestral instrument recordings from [Versilian Studios Chamber Orchestra 2 Community Edition](https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e), released under [CC0 1.0](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE). The arrangement, synthesized textures, flight effects and stereo mix were made for RAGEBAITING LHMA. The sound design also uses the project's own room, heartbeat, breath, wing, air and impact sounds.
