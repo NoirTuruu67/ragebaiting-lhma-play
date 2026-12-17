@@ -71,4 +71,4 @@ dialog button{position:absolute;top:8px;right:12px;background:#111b;line-height:
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 .meta{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:13px;text-align:right;margin:0 21px 19px;color:#e4ecec}.meta span{text-align:left;color:#9db1bc}
 @media(max-width:950px){.meta{display:none}}
-@media(max-width:660px){h1{font-weight:900;font-size:8vw;letter-spacing:-.025em}}
+@media(max-width:660px){h1{font-weight:normal;font-family:Impact,'Arial Black','Segoe UI',sans-serif;font-size:8.4vw;letter-spacing:-.025em}}
