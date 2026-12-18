@@ -58,7 +58,7 @@ function feedback() {
 }
 
 copy.onclick = () => {
-  if (form.reportValidity()) copyText(feedback(), copy)
+  window.location.href = "https://www.instagram.com/unlimited_turuu/"
 }
 
 // 4. GitHub дээр ноорог нээнэ. Хэрэглэгч өөрөө нийтэлнэ.
