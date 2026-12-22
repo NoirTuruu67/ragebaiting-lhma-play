@@ -18,12 +18,14 @@
   <!-- 1. Цэс -->
   <header class="border-b border-gray-800 bg-black/50">
     <nav class="mx-auto flex max-w-7xl flex-wrap items-center gap-5 px-5 py-4 text-sm">
-      <a href="./" class="mr-auto flex items-center text-xl font-black">
+      <a href="index.html" class="mr-auto flex items-center text-xl font-black">
         <img src="mark.svg" width="42" alt="" class="mr-2">NOIR<span class="text-orange-500">67</span>
       </a>
-      <a href="#install" class="hover:text-orange-400">Суулгах</a>
-      <a href="#keys" class="hover:text-orange-400">Удирдлага</a>
-      <a href="#feedback" class="text-orange-400">Санал өгөх</a>
+      <a href="index.html" aria-current="page" class="text-orange-400">Нүүр</a>
+      <a href="install.html" class="hover:text-orange-400">Суулгах</a>
+      <a href="keys.html" class="hover:text-orange-400">Удирдлага</a>
+      <a href="feedback.html" class="hover:text-orange-400">Санал өгөх</a>
+      <a href="credits.html" class="hover:text-orange-400">Эх сурвалж</a>
       <button id="share" class="cursor-pointer rounded-lg border border-gray-700 px-4 py-2">Линк хуулах</button>
     </nav>
   </header>
@@ -75,65 +77,9 @@
       </aside>
     </div>
 
-    <!-- 3. Заавар -->
-    <section id="install" class="mt-10 border-t border-gray-800 py-8">
-      <h2 class="mb-5 text-2xl font-bold">Хэрхэн тоглох вэ?</h2>
-      <ol class="grid gap-5 md:grid-cols-3">
-        <li><b class="text-orange-400">01　Татах</b><p>Үнэгүй татах товчоор ZIP файлыг татна.</p></li>
-        <li><b class="text-orange-400">02　Бүрэн задлах</b><p>ZIP дээр баруун товчоо дарж Extract All сонгоно.</p></li>
-        <li><b class="text-orange-400">03　Нислэгээ эхлүүлэх</b><p>Windows хавтаснаас RAGEBAITING LHMA.exe нээгээд Enter дарна.</p></li>
-        <li><b class="text-orange-400">04　чадахгүй бол яах вэ ?</b><p>CHATGPT-гээс асуу.тэгээд болохгүй бол IG-руу DM бич</p></li>
-      </ol>
-    </section>
-    <details id="keys" class="border-y border-gray-800 py-5">
-      <summary class="cursor-pointer text-xl font-bold">Удирдлага</summary>
-      <ul class="mt-4 grid gap-3 text-gray-300 md:grid-cols-3">
-        <li>W A S D — Нисэх</li>
-        <li>Хулгана — Чиглүүлэх</li>
-        <li>Space / Ctrl — Өгсөх, доошлох</li>
-        <li>Shift / X — Хурдасгах, удаашрах</li>
-        <li>Mouse 1 — Дарж бариад хооллох</li>
-        <li>Mouse 2— Бултах</li>
-        <li>F — Бай руу харах</li>
-        <li>Esc / R — Түр зогсоох, дахин эхлэх</li>
-        <li>M / F1 — Дуу, дэлгэцийн мэдээлэл</li>
-      </ul>
-    </details>
-
-    <!-- 4. Саналын форм -->
-    <section id="feedback" class="my-10 grid gap-6 rounded-xl bg-gray-900 p-6 md:grid-cols-3">
-      <div>
-        <h2 class="mb-3 text-2xl font-bold">тоглоомд юу нэммээр байна</h2>
-        <p class="text-gray-300">Тоглоомоо хамтдаа сайжруулъя. Чи дараа нь хаана нисмээр байна?</p>
-      </div>
-      <form id="survey" class="space-y-5 md:col-span-2">
-        <label class="block">Юуг сайжруулах вэ?
-          <select name="topic" class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3">
-            <option>Нислэгийн удирдлага</option>
-            <option>Дүрслэл, гэрэлтүүлэг</option>
-            <option>Дуу, хөгжим</option>
-            <option>Тоглоомын хүндрэл</option>
-            <option>Бусад</option>
-          </select>
-        </label>
-        <label class="block">Ямар шинэ level нэмэх вэ?
-          <input name="level" required maxlength="80" placeholder="Жишээ нь, шөнийн гал тогоо"
-                 class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3">
-        </label>
-        <label class="block">Тоглоомыг хэрхэн сайжруулах вэ?
-          <textarea name="idea" required rows="4" maxlength="400" placeholder="Санаагаа энд бичээрэй"
-                    class="mt-2 w-full rounded-lg border border-gray-600 bg-gray-950 p-3"></textarea>
-        </label>
-        <p class="text-sm text-gray-300">GitHub-д нэвтэрч Create дарвал санал нийтэд харагдана. Хувийн мэдээлэл бүү бичээрэй. Бүртгэлгүй бол саналаа IG .</p>
-        <div class="flex flex-wrap gap-3">
-          <button class="cursor-pointer rounded-lg bg-orange-500 px-5 py-3 font-bold text-black hover:bg-orange-400">GitHub дээр ноорог нээх ↗</button>
-          <button type="button" id="copy" class="cursor-pointer rounded-lg border border-gray-600 px-5 py-3">IG link</button>
-        </div>
-      </form>
-    </section>
-    <footer class="flex flex-wrap justify-between gap-4 pb-8 text-sm text-gray-400">
+    <footer class="flex flex-wrap mt-10 justify-between gap-4 pb-8 text-sm text-gray-400">
       <span>NOIR67　/　RAGEBAITING LHMA</span>
-      <a href="CREDITS.md">ашигласан sourse</a>
+      <a href="CREDITS.md">Ашигласан материал</a>
       <a href="trailer.mp4?v=stereo1" download>Трейлер татах ↓</a>
     </footer>
   </main>
