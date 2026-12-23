@@ -1,3 +1,5 @@
 /* Зөвхөн энэ хавтасны HTML хуудаснаас Tailwind классуудыг уншина. */
 @import "tailwindcss" source(none);
 @source "./*.html";
+/* Формын талбаруудад Tailwind-ийн үндсэн загварыг хэрэглэнэ. */
+@plugin "@tailwindcss/forms";
