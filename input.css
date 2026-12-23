@@ -1,0 +1,3 @@
+/* Зөвхөн энэ хавтасны HTML хуудаснаас Tailwind классуудыг уншина. */
+@import "tailwindcss" source(none);
+@source "./*.html";
