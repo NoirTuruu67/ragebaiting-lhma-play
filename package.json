@@ -1,0 +1,12 @@
+{
+  "name": "ragebaiting-lhma-play",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i input.css -o tailwind.css --minify",
+    "dev": "npm run build -- --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
